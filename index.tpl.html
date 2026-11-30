@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TripodTerra · Crystal of Twenty Arts</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#05040a;color:#f3e6c8;font-family:"Helvetica Neue",Inter,"PingFang TC","PingFang SC","Microsoft JhengHei",sans-serif}
+canvas{display:block;position:fixed;inset:0;cursor:grab;touch-action:none}
+.hud{position:fixed;left:0;right:0;text-align:center;pointer-events:none}
+#top{top:4.5vh}
+#brand{font-family:"Cormorant Garamond","Didot","Bodoni MT",Georgia,serif;font-size:clamp(15px,2.1vw,24px);letter-spacing:.62em;padding-left:.62em;color:#f1d79a}
+#tag{margin-top:.7em;font-size:clamp(10px,1.1vw,13px);letter-spacing:.34em;color:#bfa77a;opacity:.85}
+#top i{display:block;width:44px;height:1px;margin:.9em auto 0;background:linear-gradient(90deg,transparent,#d9b566,transparent)}
+#hint{bottom:3.5vh;font-size:clamp(10px,1vw,12px);letter-spacing:.3em;color:#9c8a6c;opacity:.75}
+#tip{position:fixed;left:50%;top:50%;width:min(300px,74vw);pointer-events:none;opacity:0;transform:translate(-50%,-100%) translateY(26px);transition:opacity .35s ease,transform .6s cubic-bezier(.2,.8,.2,1);
+ padding:16px 20px 17px;box-sizing:border-box;text-align:center;border:1px solid rgba(241,207,128,.42);border-radius:3px;
+ background:linear-gradient(160deg,rgba(26,14,38,.82),rgba(10,7,16,.78));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 0 4px rgba(241,207,128,.06)}
+#tip.below{transform:translate(-50%,0) translateY(-26px)}
+#tip.on{opacity:1;transform:translate(-50%,-100%)}
+#tip.on.below{transform:translate(-50%,0)}
+#tipNo{font-size:10px;letter-spacing:.32em;color:#b99a5c}
+#tipName{margin:.35em 0 .4em;font-family:"Cormorant Garamond","Didot","Songti TC","Songti SC","Noto Serif CJK TC","PMingLiU",Georgia,serif;font-size:25px;letter-spacing:.08em;color:#ffe7ad;text-shadow:0 0 18px rgba(255,170,70,.45)}
+#tipDesc{font-size:13px;line-height:1.7;letter-spacing:.04em;color:#d9cdb6}
+</style></head><body>
+<div id="top" class="hud"><div id="brand">TRIPODTERRA</div><div id="tag"></div><i></i></div>
+<div id="hint" class="hud"></div>
+<div id="tip"><div id="tipNo"></div><div id="tipName"></div><div id="tipDesc"></div></div>
+<script>/*BUNDLE*/</script></body></html>

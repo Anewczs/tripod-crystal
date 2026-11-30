@@ -1,0 +1,88 @@
+{
+  "ui": {
+    "tag": "Twenty arts · One chart",
+    "hint": "Hover a facet · Drag to turn"
+  },
+  "services": {
+    "bazi": {
+      "name": "BaZi Reading",
+      "desc": "Five Elements, Ten Gods and the luck cycles of your life."
+    },
+    "ziwei": {
+      "name": "Zi Wei Dou Shu",
+      "desc": "Twelve palaces and their stars, read from your natal chart."
+    },
+    "horoscope": {
+      "name": "Horoscope",
+      "desc": "Birth-chart reading, sign compatibility and forecasts."
+    },
+    "bone-weight": {
+      "name": "Bone Weight",
+      "desc": "Yuan Tiangang’s method: weigh your fate by year, month, day and hour."
+    },
+    "number": {
+      "name": "Numerology",
+      "desc": "Life-path numbers, number energy and lucky digits."
+    },
+    "tarot": {
+      "name": "Tarot",
+      "desc": "Spread readings, intuitive guidance and insight."
+    },
+    "iching": {
+      "name": "I Ching",
+      "desc": "Sixty-four hexagrams and changing lines, read for fortune."
+    },
+    "dream": {
+      "name": "Dream Reading",
+      "desc": "Dream symbols, the subconscious and what they mirror."
+    },
+    "career": {
+      "name": "Career Fortune",
+      "desc": "Career direction, timing for promotion, choice of industry."
+    },
+    "datepick": {
+      "name": "Date Selection",
+      "desc": "Auspicious days and hours, with what to do and what to avoid."
+    },
+    "matchmaking": {
+      "name": "Matchmaking",
+      "desc": "BaZi pairing, marriage compatibility and affinity."
+    },
+    "naming": {
+      "name": "Baby Naming",
+      "desc": "Names that balance the Five Elements, sound auspicious and fit the birth chart."
+    },
+    "fengshui": {
+      "name": "Home Feng Shui",
+      "desc": "Layout analysis, balanced qi and arrangements for good fortune."
+    },
+    "company_name": {
+      "name": "Company Naming",
+      "desc": "Brand names matched to the Five Elements, BaZi and industry."
+    },
+    "office": {
+      "name": "Office Feng Shui",
+      "desc": "Office layout for career fortune and team harmony."
+    },
+    "face": {
+      "name": "Face Reading",
+      "desc": "Facial features and complexion, read for your fortune."
+    },
+    "palm": {
+      "name": "Palm Reading",
+      "desc": "Palm lines: fate, life and wisdom."
+    },
+    "mbti": {
+      "name": "MBTI",
+      "desc": "Sixteen personality types and the careers that suit them."
+    },
+    "qimen": {
+      "name": "Qi Men Dun Jia",
+      "desc": "Hours, directions and the Dun Jia board, read for fortune."
+    },
+    "liuyao": {
+      "name": "Liu Yao",
+      "desc": "Coin casting, six lines and the changing hexagram."
+    }
+  }
+}
